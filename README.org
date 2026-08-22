@@ -1,0 +1,9 @@
+* mandelascii
+
+A fast, multithreaded ascii art mandelbrot zoomer in common lisp.
+
+|---------+------------------------------------------------------------|
+| source  | git:https://github.com/bonkzwonil/mandelascii.git         |
+| commit  | 0000000                                                    |
+| systems | mandelascii                                               |
+|---------+------------------------------------------------------------|
