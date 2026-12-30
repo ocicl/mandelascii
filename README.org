@@ -4,6 +4,6 @@ A fast, multithreaded ascii art mandelbrot zoomer in common lisp.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/bonkzwonil/mandelascii.git         |
-| commit  | e715203                                                    |
+| commit  | 8c4f269                                                    |
 | systems | mandelascii                                               |
 |---------+------------------------------------------------------------|
